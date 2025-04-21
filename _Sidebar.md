@@ -6,7 +6,7 @@
 
 * [Sprint 2](#)
 
-* [Ciberseguridad](https://github.com/Proyecto-integrador-ISPC-2024/proyecto-integrador-mobile-2024/wiki/Ciberseguridad)
+
 
 
 
