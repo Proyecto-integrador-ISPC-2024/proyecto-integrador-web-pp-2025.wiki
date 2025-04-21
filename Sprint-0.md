@@ -10,12 +10,16 @@
 
 ## Equipo de Desarrollo
 La aplicación se desarrolla por el equipo de desarrolladores **DevTeamCba** integrado por:
-- Alvarez, Jesica Silvina Soledad
+
+* Scrum Master:
+- Recabarren, Cristian Emanuel 
+
+* Developer team:
+- Alvarez, Jésica Silvina Soledad 
 - Caminos Picco, Albano Ezequiel
 - Negrete, Julieta de los Ángeles 
 - Pena, Lautaro 
 - Plaza, Leonardo
-- Recabarren, Cristian Emanuel 
 - Sabeff, Denisse Araceli
 - Tachini, Valentina
 - Toscano, Gustavo Ariel 
