@@ -14,6 +14,7 @@ La aplicación se desarrolla por el equipo de desarrolladores **DevTeamCba** int
 - Caminos Picco, Albano Ezequiel
 - Negrete, Julieta de los Ángeles 
 - Pena, Lautaro 
+- Plaza, Leonardo
 - Recabarren, Cristian Emanuel 
 - Sabeff, Denisse Araceli
 - Tachini, Valentina
