@@ -23,4 +23,3 @@ https://drive.google.com/file/d/1wskM8Tk1d9CAUKz4WJwh09CBTDrgZNB7/view?usp=shari
 
 
 ## Se adjunta a continucación mapa del sitio web:
-https://drive.google.com/file/d/11mm2PAzTIPOYDruvREJ0oEMqau9fzRU-/view?usp=sharing
