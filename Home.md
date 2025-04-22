@@ -20,3 +20,7 @@ https://docs.google.com/spreadsheets/d/1DZwawLDhwLz4M4KMJDkM7DbE1TV57yBi/edit?us
 
 ## Se adjunta enlace al video descriptivo de la aplicación desarrollada :
 https://drive.google.com/file/d/1wskM8Tk1d9CAUKz4WJwh09CBTDrgZNB7/view?usp=sharing
+
+
+# Se adjunta a continucación mapa del sitio web:
+https://drive.google.com/file/d/11mm2PAzTIPOYDruvREJ0oEMqau9fzRU-/view?usp=sharing
