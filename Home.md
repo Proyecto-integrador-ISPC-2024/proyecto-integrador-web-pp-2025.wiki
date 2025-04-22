@@ -23,3 +23,4 @@ https://drive.google.com/file/d/1wskM8Tk1d9CAUKz4WJwh09CBTDrgZNB7/view?usp=shari
 
 
 ## Se adjunta a continucación mapa del sitio web:
+https://viewer.diagrams.net/?tags=%7B%7D&lightbox=1&highlight=0000ff&edit=_blank&layers=1&nav=1&title=TiendadeCampeones.drawio.svg&dark=auto#Uhttps%3A%2F%2Fdrive.google.com%2Fuc%3Fid%3D11mm2PAzTIPOYDruvREJ0oEMqau9fzRU-%26export%3Ddownload#%7B%22pageId%22%3A%222c0d36ab-eaac-3732-788b-9136903baeff%22%7D
