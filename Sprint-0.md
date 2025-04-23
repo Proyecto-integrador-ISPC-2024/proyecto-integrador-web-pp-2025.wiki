@@ -25,5 +25,22 @@ La aplicación se desarrolla por el equipo de desarrolladores **DevTeamCba** int
 - Toscano, Gustavo Ariel 
 - Urcola, María Victoria 
 
+* Aquí documentaremos todo lo relativo al proceso de actualización de dicho Proyecto.
+
+## Ceremonias de Scrum:
+## Registro de scrum dailies: 
+Duración estimada de las dailies: 20-45 minutos
+
+************************************
+
+Daily Scrum _18/04/2025_ : Participaron todos los integrantes de la reunión por discord  con el objetivo de plantear mejoras para el proyecto web. Se continuó con la propuesta de ideas por grupo privado de whatsapp.
+
+---------------------------------------------------
+Daily Scrum _21/04/2025_: Participaron de la reunion todos los integrantes (via discord) para concretar las mejoras propuestas para el sistema.
 
 
+---------------------------------------------------
+Daily Scrum _22/04/2025_: Participan de llamada via discord todos los miembros del equipo para repasar rubricas antes de la entrega del sprint
+
+
+---------------------------------------------------
