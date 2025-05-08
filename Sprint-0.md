@@ -1,6 +1,6 @@
 # Tienda de Campeones
 
-**Tienda de Campeones** es una aplicación para dispositivos Android que ofrece camisetas de fútbol de todos los países que han ganado la Copa del Mundo. La aplicación permite a los usuarios registrarse, iniciar sesión, explorar productos categorizados por país, gestionar sus pedidos a través de un dashboard personalizado, contactar al equipo de soporte y confirmar sus compras de manera sencilla.
+**Tienda de Campeones** es una Tienda online que ofrece camisetas de fútbol de todos los países que han ganado la Copa del Mundo. La página web y aplicación permite a los usuarios registrarse, iniciar sesión, explorar productos categorizados por país, gestionar sus pedidos a través de un dashboard personalizado, contactar al equipo de soporte y confirmar sus compras de manera sencilla.
 
 ## Tabla de Contenidos
 
