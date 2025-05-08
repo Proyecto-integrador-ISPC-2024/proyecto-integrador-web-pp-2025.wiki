@@ -25,7 +25,8 @@ La aplicación se desarrolla por el equipo de desarrolladores **DevTeamCba** int
 - Toscano, Gustavo Ariel 
 - Urcola, María Victoria 
 
-* Aquí documentaremos todo lo relativo al proceso de actualización de dicho Proyecto.
+************************************
+
 
 ## Ceremonias de Scrum:
 ## Registro de scrum dailies: 
