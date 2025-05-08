@@ -12,12 +12,12 @@
 ## Equipo de Desarrollo
 La aplicación se desarrolla por el equipo de desarrolladores **DevTeamCba** integrado por:
 
-* Scrum Master:
+### Scrum Master:
 - Sabeff, Denisse Araceli
 
 - (ex integrante y scrum master Recabarren, Cristian Emanuel ) 
 
-* Developer team:
+### Developer team:
 - Alvarez, Jésica Silvina Soledad 
 - Caminos Picco, Albano Ezequiel
 - Negrete, Julieta de los Ángeles 
