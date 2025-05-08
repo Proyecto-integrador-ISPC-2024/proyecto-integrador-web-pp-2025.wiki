@@ -40,7 +40,12 @@ Daily Scrum _21/04/2025_: Participaron de la reunion todos los integrantes (via 
 
 
 ---------------------------------------------------
-Daily Scrum _22/04/2025_: Participan de llamada via discord todos los miembros del equipo para repasar rubricas antes de la entrega del sprint
+Daily Scrum _22/04/2025_: Participan de llamada vía discord todos los miembros del equipo para repasar rubricas antes de la entrega del sprint
 
 
 ---------------------------------------------------
+
+## Registro de retrospective:
+
+* [RETROSPECTIVE](https://ideaboardz.com/for/SPRINT%200%20-%20DEVTEAMCBA/5552028)
+
