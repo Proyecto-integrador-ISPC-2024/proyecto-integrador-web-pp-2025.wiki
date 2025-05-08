@@ -28,7 +28,8 @@ La aplicación se desarrolla por el equipo de desarrolladores **DevTeamCba** int
 ************************************
 
 
-## Ceremonias de Scrum:
+# Ceremonias de Scrum:
+
 ## Registro de scrum dailies: 
 Duración estimada de las dailies: 20-45 minutos
 
@@ -37,7 +38,7 @@ Duración estimada de las dailies: 20-45 minutos
 ♦ Daily Scrum _18/04/2025_ : Participaron todos los integrantes de la reunión por discord  con el objetivo de plantear mejoras para el proyecto web. Se continuó con la propuesta de ideas por grupo privado de whatsapp.
 
 
-♦ Daily Scrum _21/04/2025_: Participaron de la reunion todos los integrantes (via discord) para concretar las mejoras propuestas para el sistema.
+♦ Daily Scrum _21/04/2025_: Participaron de la reunión todos los integrantes (via discord) para concretar las mejoras propuestas para el sistema.
 
 
 ♦ Daily Scrum _22/04/2025_: Participan de llamada vía discord todos los miembros del equipo para repasar rubricas antes de la entrega del sprint
@@ -45,7 +46,8 @@ Duración estimada de las dailies: 20-45 minutos
 
 ---------------------------------------------------
 
-## Registro de retrospective:
+## Registro de retrospective :
 
-* [RETROSPECTIVE](https://ideaboardz.com/for/SPRINT%200%20-%20DEVTEAMCBA/5552028)
+
+* [RETROSPECTIVE realizada el día 23/04/25](https://ideaboardz.com/for/SPRINT%200%20-%20DEVTEAMCBA/5552028)
 
