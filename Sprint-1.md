@@ -50,7 +50,9 @@ El resto del equipo se mantuvo informado a través del grupo de WhatsApp.
 
 ♦ Daily Scrum _10/05/2025_: Albano y Denisse se reunen via Discord para revisar avances sobre logout y terminos y condiciones. El resto del equipo se tuvo informado mediante actualizaciones en grupo de whatsapp.
 
-♦ Daily Scrum _12/05/2025_: Se reunen vía Discord Lautaro, Victoria, Julieta, Valentina, y Denisse para comentar avances sobre gestion de usuarios, animaciones y navegación superior, carrusel, modo oscuro y terminos y condiciones.
+♦ Daily Scrum _12/05/2025_: Se reunen vía Discord Lautaro, Jesica, Victoria, Julieta, Valentina, y Denisse para comentar avances sobre gestion de usuarios, animaciones y navegación superior, carrusel, modo oscuro y terminos y condiciones.
+
+♦ Daily Scrum _13/05/2025_: Se reunen por Discord Lautaro, Victoria, Julieta, Valentina, Jesica, Albano y Denisse. Durante la reunón se arregló un bug en las rutas y confirmamos que todas las tareas del Sprint Backlog están completas, por lo que se acordó moverlas a la columna Done en el registro kanban.
 
 ---------------------------------------------------
 
