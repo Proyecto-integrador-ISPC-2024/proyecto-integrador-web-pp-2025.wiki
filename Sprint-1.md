@@ -32,6 +32,9 @@ La aplicación se desarrolla por el equipo de desarrolladores **DevTeamCba** int
 
 # Ceremonias de Scrum:
 
+♦ Planning del sprint: https://www.notion.so/Documentaci-n-de-Planning-Review-y-Retrospective-Sprint-1-1f14e14b040f80f2893bebfd4a31a1e2
+
+
 ## Registro de scrum dailies: 
 Duración estimada de las dailies: 20-45 minutos
 
