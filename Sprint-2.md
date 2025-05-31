@@ -14,9 +14,6 @@ La aplicación se desarrolla por el equipo de desarrolladores **DevTeamCba** int
 * Scrum Master:
 - Sabeff, Denisse Araceli
 
-## Casos de Testing 
-https://docs.google.com/spreadsheets/d/1RZSekWLlFzjVFiNd2mPtzLJhz559ucG2tCh0HPs2VQU/edit?usp=sharing 
-
 
 * Developer team:
 - Alvarez, Jésica Silvina Soledad 
@@ -28,6 +25,9 @@ https://docs.google.com/spreadsheets/d/1RZSekWLlFzjVFiNd2mPtzLJhz559ucG2tCh0HPs2
 - Urcola, María Victoria 
 
 * Aquí documentaremos todo lo relativo al proceso de actualización de dicho Proyecto.
+
+## Casos de Prueba para Testing
+[Planilla Testing](https://docs.google.com/spreadsheets/d/1RZSekWLlFzjVFiNd2mPtzLJhz559ucG2tCh0HPs2VQU/edit?usp=sharing)
 
 ## Ceremonias de Scrum:
 ## Registro de scrum dailies: 
