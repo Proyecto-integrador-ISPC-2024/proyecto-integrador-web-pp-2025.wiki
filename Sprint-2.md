@@ -14,6 +14,9 @@ La aplicación se desarrolla por el equipo de desarrolladores **DevTeamCba** int
 * Scrum Master:
 - Sabeff, Denisse Araceli
 
+## Casos de Testing 
+https://docs.google.com/spreadsheets/d/1RZSekWLlFzjVFiNd2mPtzLJhz559ucG2tCh0HPs2VQU/edit?usp=sharing 
+
 
 * Developer team:
 - Alvarez, Jésica Silvina Soledad 
