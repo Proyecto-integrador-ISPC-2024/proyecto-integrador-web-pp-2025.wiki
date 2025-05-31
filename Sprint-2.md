@@ -14,7 +14,6 @@ La aplicación se desarrolla por el equipo de desarrolladores **DevTeamCba** int
 * Scrum Master:
 - Sabeff, Denisse Araceli
 
-
 * Developer team:
 - Alvarez, Jésica Silvina Soledad 
 - Caminos Picco, Albano Ezequiel
