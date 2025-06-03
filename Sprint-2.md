@@ -32,4 +32,14 @@ La aplicación se desarrolla por el equipo de desarrolladores **DevTeamCba** int
 ## Registro de scrum dailies: 
 Duración estimada de las dailies: 20-45 minutos
 
+♦ Daily Scrum _28/05/2025_: Nos reunimos todos vía Discord para realizar planning, planteamos tareas y tiempos de trabajo. 
+
+♦ Daily Scrum _29/05/2025_: Reunión vía Discord, Victoria y Denisse para coordinar trabajo sobre formulario de contacto, Lautaro comenta avances con dashboard. Julieta propone nueva tarea relacionada a la pantalla de inicio. Y Leonardo comenta sobre modo oscuro.
+
+♦ Daily Scrum _30/05/2025_: Comunicación vía Whatsapp, todo el equipo comenta avances sobre: accesibilidad, modo oscuro, dashboard con sus funcionalidades para pedidos y usuarios, y formulario de contacto. 
+
+♦ Daily Scrum _31/05/2025_: Reunión por Discord con el equipo por la planilla de testing, se comentaron _bugs_ y _test cases_ para web. Quedó iniciada la planilla con test cases y bugs para **web** y se completará en los proximos dias para **mobile**. 
+
+♦ Daily Scrum _02/06/2025_: Reunión vía Discord con Lautaro y Victoria por implementación de pasarela de pago en sitio web. El resto del equipo se comunica por el grupo de Whatsapp para comentar avances sobre documentación, implementación sobre accesibilidad en la aplicación Android, coontador de productos en el carrito y conexión con Gmail para el formulario de contacto.
+
 ************************************
