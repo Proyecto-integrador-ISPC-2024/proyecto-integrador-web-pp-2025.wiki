@@ -61,7 +61,6 @@ El resto del equipo se mantuvo informado a través del grupo de WhatsApp.
 
 ## Registro de retrospective:
 
-https://ideaboardz.com/for/SPRINT%201%20DEVTEAMCBA/5553901
-
-* [RETROSPECTIVE realizada el día ](#)
+* [RETROSPECTIVE realizada el día ](#https://ideaboardz.com/for/SPRINT%201%20DEVTEAMCBA/5553901)
+[RETROSPECTIVE ](https://ideaboardz.com/for/SPRINT%201%20DEVTEAMCBA/5553901)
 
