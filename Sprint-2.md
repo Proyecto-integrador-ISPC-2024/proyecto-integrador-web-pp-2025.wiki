@@ -42,6 +42,6 @@ Duración estimada de las dailies: 20-45 minutos
 
 ♦ Daily Scrum _02/06/2025_: Reunión vía Discord con Lautaro y Victoria por implementación de pasarela de pago en sitio web. El resto del equipo se comunica por el grupo de Whatsapp para comentar avances sobre documentación, implementación sobre accesibilidad en la aplicación Android, coontador de productos en el carrito y conexión con Gmail para el formulario de contacto.
 
-♦ Daily Scrum _02/06/2025_: Reunión vía Discord con todos los miembros del equipo. Confirmamos la finalización de las tareas asignadas y realizamos un control sobre las metas propuestas para el sprint.
+♦ Daily Scrum _03/06/2025_: Reunión vía Discord con todos los miembros del equipo. Confirmamos la finalización de las tareas asignadas y realizamos un control sobre las metas propuestas para el sprint.
 
 ************************************
