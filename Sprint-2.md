@@ -45,3 +45,5 @@ Duración estimada de las dailies: 20-45 minutos
 ♦ Daily Scrum _03/06/2025_: Reunión vía Discord con todos los miembros del equipo. Confirmamos la finalización de las tareas asignadas y realizamos un control sobre las metas propuestas para el sprint.
 
 ************************************
+
+[Retrospective](https://ideaboardz.com/for/SPRINT%202%20DevTeamCba/5579713)
